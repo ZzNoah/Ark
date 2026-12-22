@@ -7,7 +7,7 @@ nav_order: 0
 
 # 版权声明 Copyright Notice
 
-本目录（[石墓密林·在线规则参考](https://zznoah.github.io/mortfolio/dolmenwood.html)）下包含的译文的版权归译者（[ZzNoah](https://zznoah.itch.io/)）所有，石墓密林（Dolmenwood）相关内容版权归 Necrotic Gnome 所有。  
+本目录（[石墓密林·在线规则参考](https://zznoah.github.io/ark/dolmenwood.html)）下包含的译文的版权归译者（[ZzNoah](https://zznoah.itch.io/)）所有，石墓密林（Dolmenwood RPG）相关内容版权归 Necrotic Gnome 所有。  
 
 本站材料并非开放内容，中文译文仅用于爱好者对照原文参考，未经版权方书面许可，不得复制、改编、重组，不得用作商业用途。  
 
