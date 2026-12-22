@@ -4,9 +4,25 @@ theme: just-the-docs
 
 url: https://zznoah.github.io/Ark/
 
- #aux_links:
- #  Template Repository: https://github.com/sunflowermans/just-the-games-template
- #  Live Example: https://games.puzzledungeon.com/
+
+color_scheme: foo
+nav_enabled: true #开导航侧边栏
+heading_anchors: true #开标题链接
+
+aux_links:
+   地下二层 b02: https://b02.zulipchat.com/
+ #  Github 仓库：ttps://zznoah.github.io/Ark/
+
+
+nav_external_links: #外部导航链接
+  - title: 石冢 Cairn
+    url: https://cn.cairnrpg.com/
+    hide_icon: false
+    opens_in_new_tab: true
+  - title: 最棒论坛：b02
+    url: https://b02.zulipchat.com/
+    hide_icon: false
+    opens_in_new_tab: true
 
 defaults:
   - scope:
