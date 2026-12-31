@@ -1,7 +1,10 @@
 ---
-layout: home
 title: 主页
-nav_order: 1
+layout: home
+nav_order: 0
+description: "Reference at the speed of play."
+permalink: /
+nav_exclude: true
 ---
 
 欢迎来到「Zz诺亚方舟」，这里是 [@ZzNoah](https://zznoah.itch.io/) 的交互式 TTRPG 资料站。
